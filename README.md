@@ -13,7 +13,7 @@ Persist TeqFW DEM models in browser IndexedDB while application code uses portab
 
 ## Why use it
 
-The adapter maps logical entities to object stores and provides CRUD, list and atomic batches. Hosts control model composition, initialization and browser storage lifecycle.
+The adapter maps logical entities to object stores, so browser features can use DEM repositories for CRUD, list and atomic batches. Hosts control model composition, initialization and browser storage lifecycle.
 
 ## Getting started
 
