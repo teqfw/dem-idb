@@ -1,13 +1,27 @@
 {
   "name": "@teqfw/dem-idb",
   "version": "2.3.1",
-  "description": "IndexedDB persistence adapter for TeqFW Domain Entity Model.",
+  "description": "Persist TeqFW Domain Entity Models in browser IndexedDB through portable repositories.",
+  "keywords": [
+    "agent skill",
+    "data-model",
+    "dem",
+    "esm",
+    "indexeddb",
+    "teqfw",
+    "tequila framework"
+  ],
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/teqfw/dem-idb.git"
   },
   "homepage": "https://github.com/teqfw/dem-idb#readme",
+  "author": {
+    "name": "Alex Gusev",
+    "email": "alex@flancer64.com",
+    "url": "https://github.com/flancer64"
+  },
   "files": [
     "CHANGELOG.md",
     "LICENSE",
