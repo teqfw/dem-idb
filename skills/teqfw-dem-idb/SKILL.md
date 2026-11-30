@@ -5,7 +5,7 @@ description: Integrate the TeqFW DEM IndexedDB adapter into a browser host.
 
 # DEM IndexedDB adapter
 
-Read the package README for the current API, schema-update behavior, capabilities and limitations. DEM compiles JSON declarations; this adapter consumes the effective model. Register the DEM and DEM-IDB browser namespace roots before resolution. For deliberate initialization, configure `Adapter.open({model,name})` and call `createSchema()` explicitly.
+Read [integration and capabilities](references/integration.md) for the API, schema-update behavior, capabilities and limitations. DEM compiles JSON declarations; this adapter consumes the effective model. Register the DEM and DEM-IDB browser namespace roots before resolution. For deliberate initialization, configure `Adapter.open({model,name})` and call `createSchema()` explicitly.
 
 DEM schema descriptors use Format 2. Legacy Format 1 schema descriptors are
 intentionally rejected without a compatibility mode; host maps remain Format 1.
@@ -65,7 +65,7 @@ data validation or guarantee against a concurrent replacement.
 
 ## Native CryptoKey integration
 
-Follow the README's executable composition example: register
+For native CryptoKey composition: register
 `TeqFw_Dem_IDb_Type_CryptoKey_Provider$` before finalizing the host Registry and
 compiling; bind `TeqFw_Dem_IDb_Type_CryptoKey_Handler$` with DEM Runtime to that
 model; pass `runtime` to `Adapter.open` or Provider configuration. Core-only models
