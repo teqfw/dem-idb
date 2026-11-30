@@ -23,36 +23,9 @@ Install DEM, its DI peer and the browser adapter:
 npm install @teqfw/dem @teqfw/dem-idb @teqfw/di
 ```
 
-Serve the ESM modules and register `TeqFw_Dem_` and `TeqFw_Dem_IDb_` namespace roots in a browser Container. With that `container`, compile a model and store a record:
-
-```js
-const registry = await container.get('TeqFw_Dem_Registry$');
-registry.finalize();
-const compiler = await container.get('TeqFw_Dem_Compile$');
-const {model} = await compiler.exec({schemas: [{
-    packageName: '@example/app',
-    filename: 'dem-schema.json',
-    document: {
-        $format: 2,
-        $namespace: '/app/',
-        user: {attributes: [
-            {name: 'id', type: {name: 'identity'}, generation: true},
-            {name: 'name', type: {name: 'text'}},
-        ]},
-    },
-}]});
-const adapter = await container.get('TeqFw_Dem_IDb_Adapter$');
-const backend = await adapter.open({model, name: 'example-app'});
-await backend.createSchema(); // Explicit creation or model update; retains records.
-const users = await backend.get({path: '/app/user'});
-const {record} = await users.create({record: {name: 'Ada'}});
-const key = {kind: 'primary', values: {id: record.id}};
-await users.read({key});
-await users.update({key, changes: {name: 'Ada Lovelace'}});
-const {records} = await users.list({selection: {limit: 20}});
-await users.delete({key});
-await backend.close();
-```
+Follow the complete [browser quick start](skills/teqfw-dem-idb/references/getting-started.md)
+to serve the modules locally, compose the Container and read back a record. The
+page displays `Ada`.
 
 ## Agent Skill
 

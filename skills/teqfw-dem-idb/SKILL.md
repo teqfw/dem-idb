@@ -5,7 +5,7 @@ description: Integrate the TeqFW DEM IndexedDB adapter into a browser host.
 
 # DEM IndexedDB adapter
 
-Read [integration and capabilities](references/integration.md) for the API, schema-update behavior, capabilities and limitations. DEM compiles JSON declarations; this adapter consumes the effective model. Register the DEM and DEM-IDB browser namespace roots before resolution. For deliberate initialization, configure `Adapter.open({model,name})` and call `createSchema()` explicitly.
+For a complete browser host, see [getting started](references/getting-started.md). Read [integration and capabilities](references/integration.md) for the API, schema-update behavior, capabilities and limitations. DEM compiles JSON declarations; this adapter consumes the effective model. Register the DEM and DEM-IDB browser namespace roots before resolution. For deliberate initialization, configure `Adapter.open({model,name})` and call `createSchema()` explicitly.
 
 DEM schema descriptors use Format 2. Legacy Format 1 schema descriptors are
 intentionally rejected without a compatibility mode; host maps remain Format 1.
