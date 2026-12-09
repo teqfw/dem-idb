@@ -3,26 +3,33 @@
   "version": "2.3.2",
   "description": "Persist TeqFW Domain Entity Models in browser IndexedDB through portable repositories.",
   "keywords": [
-    "teqfw",
-    "tequila-framework",
-    "modular-applications",
     "agent-skills",
     "data-model",
     "dem",
     "esm",
-    "indexeddb"
+    "indexeddb",
+    "modular-applications",
+    "teqfw",
+    "tequila-framework"
   ],
-  "license": "Apache-2.0",
+  "homepage": "https://github.com/teqfw/dem-idb#readme",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/teqfw/dem-idb.git"
   },
-  "homepage": "https://github.com/teqfw/dem-idb#readme",
+  "license": "Apache-2.0",
   "author": {
-    "name": "Alex Gusev",
     "email": "alex@flancer64.com",
+    "name": "Alex Gusev",
     "url": "https://wiredgeese.com/"
   },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types.d.ts"
+    }
+  },
+  "types": "types.d.ts",
   "files": [
     "CHANGELOG.md",
     "LICENSE",
@@ -31,13 +38,6 @@
     "src/",
     "types.d.ts"
   ],
-  "type": "module",
-  "exports": {
-    ".": {
-      "types": "./types.d.ts"
-    }
-  },
-  "types": "types.d.ts",
   "scripts": {
     "test": "node --test test/integration.test.mjs test/unit/*.test.mjs test/unit/Api/*.test.mjs test/unit/Type/CryptoKey/*.test.mjs",
     "test:browser": "node --test test/browser/Runtime.test.mjs",
